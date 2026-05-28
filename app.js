@@ -6,3 +6,6 @@ console.log(b)
 
 c = a + b
 console.log(c)
+
+d = a * b
+console.log(d)
