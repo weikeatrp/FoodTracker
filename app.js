@@ -68,10 +68,5 @@ app.post('/delete', function(req, res) {
 app.listen(3000, function() {
     console.log('Server is running on http://localhost:3000');
 });
-=======
-c = a + b
-console.log(c)
 
-d = a * b
-console.log(d)
->>>>>>> 7daf5aaec21aeeb58113b2d5149e6687e05b4920
+
