@@ -4,7 +4,7 @@ const app = express();
 app.set('view engine', 'ejs');
 app.use(express.urlencoded({ extended: true }));
 
-<<<<<<< HEAD
+
 let foodInventory = [
     { id: 1, name: 'Milk', expiry: '2026-06-01' },
     { id: 2, name: 'Eggs', expiry: '2026-05-30' }
